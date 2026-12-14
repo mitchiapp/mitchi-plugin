@@ -1,0 +1,12 @@
+{
+  "name": "mitchiapp",
+  "description": "Mitchi tools for drafting, scheduling and checking social posts.",
+  "owner": { "name": "Mitchi", "email": "hello@mitchi.app" },
+  "plugins": [
+    {
+      "name": "mitchi",
+      "source": "./",
+      "description": "Prepare private social drafts, review a schedule and check delivery in Mitchi."
+    }
+  ]
+}
