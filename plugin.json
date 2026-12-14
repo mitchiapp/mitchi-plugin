@@ -7,7 +7,7 @@
     "name": "Mitchi",
     "url": "https://mitchi.app"
   },
-  "homepage": "https://mitchi.app/features/social-media-mcp",
-  "repository": "https://github.com/xtawfik/mitchi-plugin",
+  "homepage": "https://mitchi.app/integrations/grok-bot",
+  "repository": "https://github.com/mitchiapp/mitchi-plugin",
   "keywords": ["social-media", "marketing", "scheduling", "publishing", "mcp"]
 }

@@ -8,11 +8,11 @@ This package contains one [remote MCP connection](mcp.json) and one [posting ski
 
 ## Connect
 
-1. In a compatible client, add the plugin from this repository. For a manual server connection in Grok Bot desktop, open **Connect apps → Add a custom connector**. Choose **Remote HTTPS**, name the server **Mitchi** and enter `https://mcp.mitchi.app`. Select **Add plugin**.
+1. Open [Mitchi in the Grok Bot Directory](https://grok-bot.directory/apps/mitchi) and select **Add to Grok Bot**. Review the server address `https://mcp.mitchi.app` and the `mitchi-post` skill.
 2. Sign in through the Mitchi consent page and choose your workspace. Start with **Read workspace**. An eligible Grok Bot account is required to use Grok Bot.
 3. Open a new conversation with the connection enabled. Ask “Which Mitchi workspace is connected? List its channels.” Check the account names before proceeding.
 
-When adding the server manually, you can also add the [posting skill](skills/mitchi-post/SKILL.md) separately. Avoid adding a second server if the installed plugin already provides one.
+For a manual connection in Grok Bot desktop, open **Connect apps → Add a custom connector**. Choose **Remote HTTPS**, name the server **Mitchi** and enter `https://mcp.mitchi.app`. Select **Add plugin**. You can add the [posting skill](skills/mitchi-post/SKILL.md) separately. Avoid adding a second server if the installed plugin already provides one.
 
 ## Permissions
 
@@ -28,4 +28,4 @@ For example, ask “Save a private draft for our company page announcing the new
 
 The assistant sends tool inputs to Mitchi's hosted service and receives results within the permissions you grant. These can include channel details, post content, media references and delivery status. Keep secrets out of prompts. Remove the plugin in the client and revoke its grant under [Account → API & MCP](https://web.mitchi.app/account/connections) to disconnect.
 
-[Mitchi setup guide](https://mitchi.app/features/social-media-mcp) · [Privacy](https://mitchi.app/privacy) · [Grok Bot connector help](https://docs.grok.com/grok-bot/computer-and-apps)
+[Mitchi setup guide](https://mitchi.app/integrations/grok-bot) · [Privacy](https://mitchi.app/privacy) · [Grok Bot connector help](https://docs.grok.com/grok-bot/computer-and-apps)
