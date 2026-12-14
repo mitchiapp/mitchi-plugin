@@ -1,0 +1,20 @@
+{
+  "name": "mitchi",
+  "version": "1.0.0",
+  "description": "Create private social drafts, schedule approved posts and check delivery for each connected channel in your Mitchi workspace.",
+  "author": {
+    "name": "Mitchi"
+  },
+  "homepage": "https://mitchi.app/features/social-media-mcp",
+  "repository": "https://github.com/xtawfik/mitchi-plugin",
+  "keywords": [
+    "social-media",
+    "marketing",
+    "scheduling",
+    "publishing",
+    "mcp"
+  ],
+  "displayName": "Mitchi",
+  "logo": "assets/mitchi.png",
+  "mcpServers": "./.mcp.json"
+}
