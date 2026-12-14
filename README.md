@@ -4,7 +4,7 @@
 
 Connect your [Mitchi workspace](https://web.mitchi.app) to an assistant to draft social posts, schedule a reviewed caption and check delivery for each channel.
 
-This package contains one [remote MCP connection](mcp.json) and one [posting skill](skills/mitchi-post/SKILL.md). It contains no local commands, install scripts or credentials. It uses the [Agent Plugins format](https://agent-plugins.org/).
+This package contains one [remote MCP connection](mcp.json) and one [posting skill](skills/mitchi-post/SKILL.md). It contains no local commands, install scripts or credentials. The [Agent Plugins format](https://agent-plugins.org/) and the [Claude-compatible manifest](.claude-plugin/plugin.json) describe the same connection and skill. Choose one installation method.
 
 ## Connect
 
