@@ -1,0 +1,31 @@
+<img src="assets/mitchi.png" width="64" height="64" alt="Mitchi">
+
+# Mitchi for Grok Bot
+
+Connect your [Mitchi workspace](https://web.mitchi.app) to an assistant to draft social posts, schedule a reviewed caption and check delivery for each channel.
+
+This package contains one [remote MCP connection](mcp.json) and one [posting skill](skills/mitchi-post/SKILL.md). It contains no local commands, install scripts or credentials. It uses the [Agent Plugins format](https://agent-plugins.org/).
+
+## Connect
+
+1. In a compatible client, add the plugin from this repository. For a manual server connection in Grok Bot desktop, open **Connect apps → Add a custom connector**. Choose **Remote HTTPS**, name the server **Mitchi** and enter `https://mcp.mitchi.app`. Select **Add plugin**.
+2. Sign in through the Mitchi consent page and choose your workspace. Start with **Read workspace**. An eligible Grok Bot account is required to use Grok Bot.
+3. Open a new conversation with the connection enabled. Ask “Which Mitchi workspace is connected? List its channels.” Check the account names before proceeding.
+
+When adding the server manually, you can also add the [posting skill](skills/mitchi-post/SKILL.md) separately. Avoid adding a second server if the installed plugin already provides one.
+
+## Permissions
+
+| Goal | Mitchi permissions |
+| --- | --- |
+| View connected accounts or check delivery | Read workspace |
+| Save or validate a private draft | Read workspace and Manage drafts |
+| Schedule or publish an approved post | Read workspace, Manage drafts and Publish posts |
+
+For example, ask “Save a private draft for our company page announcing the new opening hours. Show me its link and leave it unpublished.” For scheduling, specify an exact destination, date and time zone. Review the outgoing content and confirm it before submission. Scheduling queues a real post. Channel capabilities and workspace limits apply.
+
+## Data and access
+
+The assistant sends tool inputs to Mitchi's hosted service and receives results within the permissions you grant. These can include channel details, post content, media references and delivery status. Keep secrets out of prompts. Remove the plugin in the client and revoke its grant under [Account → API & MCP](https://web.mitchi.app/account/connections) to disconnect.
+
+[Mitchi setup guide](https://mitchi.app/features/social-media-mcp) · [Privacy](https://mitchi.app/privacy) · [Grok Bot connector help](https://docs.grok.com/grok-bot/computer-and-apps)
